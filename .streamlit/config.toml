@@ -1,0 +1,7 @@
+[client]
+# Посетитель не видит текст ошибок и пути к файлам
+showErrorDetails = "none"
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
